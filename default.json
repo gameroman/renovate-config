@@ -39,6 +39,10 @@
       "groupName": "solid-js dependencies"
     },
     {
+      "matchPackageNames": ["svelte", "@sveltejs/*"],
+      "groupName": "svelte dependencies"
+    },
+    {
       "matchPackageNames": ["tsdown", "rolldown-plugin-dts", "rolldown"],
       "groupName": "tsdown and rolldown"
     },
