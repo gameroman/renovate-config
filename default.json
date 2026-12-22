@@ -12,7 +12,12 @@
   "commitMessageAction": "update",
   "labels": ["dependencies"],
   "packageRules": [
-    { "matchPackagePatterns": ["*"], "semanticCommitType": "chore" },
+    { "matchPackageNames": ["*"], "semanticCommitType": "chore" },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "github actions",
+      "addLabels": ["github-actions"]
+    },
     {
       "matchDatasources": ["npm"],
       "changelogUrl": "https://main.npmx.dev/diff/{{{depName}}}/v/{{{currentVersion}}}...{{{newVersion}}}",
