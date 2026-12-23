@@ -44,7 +44,7 @@
       "groupName": "solid-js dependencies"
     },
     {
-      "matchPackageNames": ["svelte", "@sveltejs/*"],
+      "matchPackageNames": ["svelte", "svelte-check", "@sveltejs/*"],
       "groupName": "svelte dependencies"
     },
     {
