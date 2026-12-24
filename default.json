@@ -48,6 +48,10 @@
       "groupName": "svelte dependencies"
     },
     {
+      "matchPackageNames": ["@unplugin-pwa/core", "@vite-pwa/*"],
+      "groupName": "pwa dependencies"
+    },
+    {
       "matchPackageNames": ["tsdown", "rolldown-plugin-dts", "rolldown"],
       "groupName": "tsdown and rolldown"
     },
